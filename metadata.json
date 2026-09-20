@@ -1,0 +1,6 @@
+{
+  "name": "Истории после полуночи: Ключ",
+  "description": "Аудиокнига и атмосферный плеер для рассказа «Ключ, который отец оставил перед исчезновением». Серия 1: Последняя ночь.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
